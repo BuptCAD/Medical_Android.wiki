@@ -9,7 +9,7 @@ API 接入举例：
 
 
          private void sections() {
-                                              CustomRequest objectRequest = new    CustomRequest(Request.Method.POST,       Constant.API_HOSPITAL_SECTION_LIST, null,
+                  CustomRequest objectRequest = new    CustomRequest(Request.Method.POST,       Constant.API_HOSPITAL_SECTION_LIST, null,
                     new Response.Listener<JSONObject>() {
                     @Override
                     public void onResponse(JSONObject jsonObject) {
@@ -50,21 +50,21 @@ API 接入举例：
 转化为实体对象是为了方便展示（适配器好写）适配器类似这样：
 
 
- ／／ adapter = new BaseAdapter() {
-            @Override
-            public int getCount() {
-                return items.size();
-            }
+         adapter = new BaseAdapter() {
+             @Override
+             public int getCount() {
+                 return items.size();
+             }
 
-            @Override
-            public Section getItem(int position) {
-                return items.get(position);
-            }
+             @Override
+             public Section getItem(int position) {
+                 return items.get(position);
+             }
 
-            @Override
-            public long getItemId(int position) {
-                return position;
-            }
+             @Override
+             public long getItemId(int position) {
+                 return position;
+             }
 
             @Override
             public View getView(int position, View convertView, ViewGroup parent) {
