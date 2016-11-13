@@ -8,9 +8,9 @@ API 接入举例：
 ##2.在在需要展示科室列表的Order2_Activity中建立一个类似的方法：
 
 
-／／ private void sections() {
-        CustomRequest objectRequest = new CustomRequest(Request.Method.POST, Constant.API_HOSPITAL_SECTION_LIST, null,
-                new Response.Listener<JSONObject>() {
+         private void sections() {
+                                              CustomRequest objectRequest = new    CustomRequest(Request.Method.POST,       Constant.API_HOSPITAL_SECTION_LIST, null,
+                    new Response.Listener<JSONObject>() {
                     @Override
                     public void onResponse(JSONObject jsonObject) {
                         Log.d("TAG-response", jsonObject.toString());
