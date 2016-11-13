@@ -6,6 +6,8 @@ API 接入举例：
 #接入步骤：
 ##1.在Constant类中新建常量： public static final String API_HOSPITAL_SECTION_LIST = HOST + "/framework/hospital/hospital_section_list/";
 ##2.在在需要展示科室列表的Order2_Activity中建立一个类似的方法：
+
+
  private void sections() {
         CustomRequest objectRequest = new CustomRequest(Request.Method.POST, Constant.API_HOSPITAL_SECTION_LIST, null,
                 new Response.Listener<JSONObject>() {
@@ -46,6 +48,8 @@ API 接入举例：
     }
 需要注意的是注释的那一行： ／／将json字符串转化为实体对象（Section）
 转化为实体对象是为了方便展示（适配器好写）适配器类似这样：
+
+
   adapter = new BaseAdapter() {
             @Override
             public int getCount() {
